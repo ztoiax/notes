@@ -15,13 +15,17 @@ tags: []
     * [nas软件](#nas软件)
   * [其他os](#其他os)
   * [虚拟机系统](#虚拟机系统)
-* [file](#file)
-  * [文件传输](#文件传输)
-  * [文件管理器](#文件管理器)
-  * [文件清理](#文件清理)
-  * [云盘](#云盘)
-  * [其他](#其他)
-* [多媒体相关](#多媒体相关)
+* [gui](#gui)
+  * [桌面相关](#桌面相关)
+    * [顶部栏](#顶部栏)
+    * [其他](#其他)
+  * [file](#file)
+    * [文件传输](#文件传输)
+    * [文件管理器](#文件管理器)
+    * [磁盘分析和清理](#磁盘分析和清理)
+    * [解压缩](#解压缩)
+    * [云盘](#云盘)
+    * [其他](#其他-1)
   * [下载器](#下载器)
     * [支持下载各种平台的下载器](#支持下载各种平台的下载器)
   * [图片](#图片)
@@ -35,13 +39,13 @@ tags: []
     * [ocr截图识别文字](#ocr截图识别文字)
     * [图片压缩](#图片压缩)
     * [提升画质](#提升画质)
-    * [其他](#其他-1)
+    * [其他](#其他-2)
   * [视频](#视频)
     * [播放器](#播放器)
     * [服务](#服务)
     * [ai提升视频质量](#ai提升视频质量)
     * [剪辑](#剪辑)
-    * [其他](#其他-2)
+    * [其他](#其他-3)
   * [漫画](#漫画)
   * [音乐播放器](#音乐播放器)
     * [基于平台源的音乐播放器](#基于平台源的音乐播放器)
@@ -54,9 +58,15 @@ tags: []
     * [markdown相关](#markdown相关)
     * [note](#note)
     * [画图](#画图)
+    * [ai开源著名商业软件](#ai开源著名商业软件)
+      * [office](#office)
+      * [Adobe套件](#adobe套件)
+      * [音频](#音频-1)
+      * [cad](#cad)
+      * [ERP/CRM 系统](#erpcrm-系统)
   * [游戏相关](#游戏相关)
     * [模拟器](#模拟器)
-* [工具](#工具)
+  * [工具](#工具)
   * [键盘鼠标相关](#键盘鼠标相关)
   * [翻译](#翻译)
   * [投屏和远程控制](#投屏和远程控制)
@@ -65,16 +75,16 @@ tags: []
     * [ssh客户端](#ssh客户端)
   * [密码相关](#密码相关)
   * [镜像u盘相关](#镜像u盘相关)
-* [浏览器](#浏览器)
-* [第三方客户端](#第三方客户端)
-* [流行软件相关](#流行软件相关)
-  * [微信相关](#微信相关)
-* [金融](#金融)
-* [桌面工具](#桌面工具)
-* [通信](#通信)
-* [运行windows程序](#运行windows程序)
-* [其他](#其他-3)
-* [类似项目](#类似项目)
+  * [浏览器](#浏览器)
+  * [第三方客户端](#第三方客户端)
+  * [流行软件相关](#流行软件相关)
+    * [微信相关](#微信相关)
+  * [金融](#金融)
+  * [地图相关](#地图相关)
+  * [通信](#通信)
+  * [运行windows程序](#运行windows程序)
+  * [其他](#其他-4)
+  * [类似项目](#类似项目)
 
 <!-- mtoc-end -->
 
@@ -204,9 +214,46 @@ tags: []
 
 - [Bass OS - Android x86_64, Raspberry Pi & VirtIO Kiosk OS](https://bassos.navotpala.tech/)
 
-# file
+# gui
 
-## 文件传输
+## 桌面相关
+
+### 顶部栏
+
+- [AGS](https://aylur.github.io/ags/)
+
+- [gpui-shell: Wayland desktop shell and status bar in Rust with GPUI, featuring a modular bar, launcher, and control center for Hyprland and Niri.](https://github.com/andre-brandao/gpui-shell/tree/main)
+
+### 其他
+
+- [noti: 任务完成后通知](https://github.com/variadico/noti)
+
+- [BongoCat: 🐱 跨平台互动桌宠 BongoCat，为桌面增添乐趣！](https://github.com/ayangweb/BongoCat)
+    - [Awesome-BongoCat: 🚀 汇聚优质的第三方 BongoCat 模型！](https://github.com/ayangweb/Awesome-BongoCat)
+    - [wayland-bongocat: bongocat for your desktop ₍^. .^₎](https://github.com/saatvik333/wayland-bongocat)
+- [BongoCat: 🩷 💘C × SDL3 × OpenGL, stir it up, mash it together! Bong~ Bongocat!!! Don't be shy, join here🧸: https://discord.gg/vf8jqnattk](https://github.com/vladelaina/BongoCat)
+
+- [KuroCat: KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）](https://github.com/chanke17/KuroCat)
+
+- [EcoPaste: 🎉跨平台的剪贴板管理工具](https://github.com/EcoPasteHub/EcoPaste)
+
+- [kando: 跨平台的饼式鼠标快捷键](https://github.com/kando-menu/kando)
+
+- [markeron: 跨平台。在当前桌面上的画标记工具，可以画各种图案。](https://github.com/ifer47/markeron)
+
+- [rubick: 跨平台的类似启动的工具箱，原则是一切皆插件。基于 electron 的开源工具箱，自由集成丰富插件。](https://github.com/rubickCenter/rubick)
+
+- [magpie: 跨平台启动器。Spotlight-style local search for everything you saved and forgot: GitHub stars, local files, images, and bookmarks. Privacy-first, no full-disk scanning, fully on-device.](https://github.com/newdee/magpie)
+
+- [WallpaperEM:WallpaperEM 是一款开源的动态壁纸引擎：浏览并下载 Steam 创意工坊（Wallpaper Engine）壁纸，一键应用到桌面。支持 视频 / GIF / 网页 / 场景（WebGL）/ 图片 五类壁纸、多显示器、托盘与全局快捷键；内置 MCP 服务，可以用 AI 直接创作壁纸工程。](https://github.com/oneincase/WallpaperEM)
+
+- [rubick：工具箱、启动框](https://github.com/rubickCenter/rubick)
+
+i
+
+## file
+
+### 文件传输
 
 
 - [localsend](https://github.com/localsend/localsend)
@@ -231,7 +278,7 @@ tags: []
 
 - [tiez-clipboard: TieZ 是一款基于 Tauri 的跨平台剪贴板管理器。支持剪切板分类、持久化保存、同步，文件局域网传输等功能](https://github.com/jimuzhe/tiez-clipboard)
 
-## 文件管理器
+### 文件管理器
 
 - [dolphin](https://github.com/KDE/dolphin)
 
@@ -248,7 +295,9 @@ tags: []
 - [filestash：跨平台一个网页版的文件管理器，支持 S3、FTP、WebDAV、Git、Mysql、Backblaze 等各种协议和云服务。](https://github.com/mickael-kerjean/filestash)
     - [fdrive: Universal File Sync](https://github.com/mickael-kerjean/fdrive)
 
-## 文件清理
+- [Bennu: Bennu—Rust实现的原生Linux文件管理器。类似ranger的视图方式，支持localsend给手机传文件等功能。](https://github.com/nsjsv/Bennu)
+
+### 磁盘分析和清理
 
 - [bleachbit: 清理工具](https://www.bleachbit.org/)
 
@@ -265,7 +314,17 @@ tags: []
 
 - [WhoShitsonMyC: 通过扫描磁盘建立快照，实现磁盘空间变化对比轻量小工具](https://github.com/Kami958/WhoShitsonMyC)
 
-## 云盘
+- [disktree: A treemap for finding and removing what fills your disk, for Omarchy. Rust + GPUI.](https://github.com/tobi/disktree)
+
+- [vano: Native desktop disk analyzer in Rust. See what fills your disk in an animated treemap and safely move the clutter to the Trash.](https://github.com/tanisperez/vano)
+
+- [dupeguru: 查找重复文件](https://github.com/arsenetar/dupeguru)
+
+### 解压缩
+
+- [hatchzip: HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.](https://github.com/xevrion/hatchzip)
+
+### 云盘
 
 - [蜗牛云盘：阿里云盘第三方](https://github.com/liupan1890/aliyunpan/issues/901)
 
@@ -295,8 +354,6 @@ tags: []
 
 - [taosync: 同步到网盘的工具。TaoSync是一个适用于OpenList v3+的自动化同步工具/Sync for OpenList/AList](https://github.com/dr34m-cn/taosync)
 
-## 其他
-
 - [filelight](https://kde.org/applications/en/filelight)
 
     ![image](./Pictures/awesomegui/filelight.avif)
@@ -304,6 +361,9 @@ tags: []
 - [stacer](https://github.com/oguzhaninan/Stacer)
 
     ![image](./Pictures/awesomegui/stacer.avif)
+
+
+### 其他
 
 - [timeshif: backup](https://github.com/teejee2008/timeshift.avif)
 
@@ -318,13 +378,11 @@ tags: []
 
 - [Arqiver: qt的压缩解压工具](https://github.com/tsujan/Arqiver)
 
-- [dupeguru: 查找重复文件](https://github.com/arsenetar/dupeguru)
-
-# 多媒体相关
-
 ## 下载器
 
 - [Surge: 终端tui的高速下载工具，比ariac2快。这是一款采用 Go 语言开发的终端下载工具，可将下载文件自动切分为多个数据块并行下载，支持从多个镜像源下载、自动故障转移、顺序下载模式等功能。](https://github.com/surge-downloader/Surge)
+
+- [downloadcraft: DownloadCraft - lightweight offline-first IDM alternative in Rust (egui GUI + CLI, segmented downloads, scheduler, browser integration)](https://github.com/hungry-detective/downloadcraft)
 
 - [aria2-next: 跨平台Redefining the next generation of aria2](https://github.com/AnInsomniacy/aria2-next)
 
@@ -338,7 +396,6 @@ tags: []
     - [gopeed-extension-youtube: Youtube video download extension of gopeed.](https://github.com/monkeyWie/gopeed-extension-youtube)
     - [gopeed-extension-twitter: Twitter media download extension of gopeed.](https://github.com/monkeyWie/gopeed-extension-twitter)
     - [gopeed-extension-huggingface: A gopeed-extension for downloading models and datasets from huggingface, hf-mirror and modelscope. Huggingface download](https://github.com/DSYZayn/gopeed-extension-huggingface)
-- [Hitomi-Downloader: yt-dlp的gui版](https://github.com/KurtBestor/Hitomi-Downloader)
 
 - [axel: cli命令行下载](https://github.com/axel-download-accelerator/axel)
 
@@ -366,6 +423,8 @@ tags: []
 
 - [ab-download-manager：类似idm的下载器](https://github.com/amir1376/ab-download-manager)
 
+- [misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux](https://github.com/anefzaoui/misterdownloadmanager)
+
 - [JDownloader.org - Official Homepage](https://jdownloader.org/home/index)
 
 - [amule: ed2k下载](https://github.com/amule-project/amule)
@@ -385,16 +444,25 @@ tags: []
     - [trackerslist](https://trackerslist.com/all.txt)
     - [海盗湾](https://thepiratebay.org/index.html)
 
+- [prism-download-manager: The fast, beautiful, open-source download manager for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, crash-safe resume.](https://github.com/FortoGraphy/prism-download-manager)
+
 ### 支持下载各种平台的下载器
+
+- [wechatDownload: 微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用](https://github.com/qiye45/wechatDownload)
+
+- [yt-dlp-gui: A modern cross-platform GUI for yt-dlp. Download videos from YouTube, Bilibili, TikTok and 1000+ sites. Built with Tauri + Vue.](https://github.com/imsyy/yt-dlp-gui)
+
+- [Hitomi-Downloader: yt-dlp的gui版](https://github.com/KurtBestor/Hitomi-Downloader)
 
 - [ytDownloader: gui下载器，支持数百种平台如youtube、bilibli等](https://github.com/aandrew-me/ytDownloader)
 
-- [videdown: 跨平台Videdown 是一款现代化的开源视频下载工具，让你可以从抖音 小红书 B站 YT Instagram等网站下载无水印高清视频](https://github.com/cshuangyy/videdown)
+- [videdown: Videdown 是一款现代化的开源视频下载工具，让你可以从抖音 小红书 B站 YT Instagram等网站下载无水印高清视频。基于 Electron 构建，使用 yt-dlp 作为下载引擎](https://github.com/cshuangyy/videdown)
 
 - [res-downloader: 嗅探抓取资源。视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!](https://github.com/putyy/res-downloader?tab=readme-ov-file)
 
 - [VidBee: yt-dlp的gui版。还支持rss自动下载功能，只要订阅了up主后，发布的新视频可以自动下载。还有浏览器插件，可以下载的内容，页面上会显示下载按钮。](https://github.com/nexmoe/VidBee)
 
+- [clipvault-video-downloader: 跨平台Free, open-source video downloader for YouTube, TikTok, Instagram and 1000+ sites: 8K video, MP3 with cover art, TikTok without watermark, playlists and subtitles. No ads, no account.](https://github.com/quakeraikagearm/clipvault-video-downloader)
 
 ## 图片
 
@@ -499,6 +567,8 @@ tags: []
 
 - [Cinetry: 开源版网易爆米花。Cinetry音视频播放器，Jellyfin、Emby、CMS、IPTV、Webdav、Alist、Openlist、Subsonic、Navidrom、GD音乐台、audiobookshelf、道理鱼、飞牛影视数据导入，服务器一键切换，多服务器数据聚合搜索，支持Andorid、iOS、Windows、macOS、Linux、TV，不扫库，纯本地客户端](https://github.com/gstory0404/Cinetry)
 
+- [debrify: 跨平台支持多种视频源的播放器，如webdav、pikpak、emby、jellyfin、iptv、youtube等](https://github.com/varunsalian/debrify)
+
 - [NipaPlay-Reload: NipaPlay-Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、Android 和 iOS。集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin媒体库。采用 Flutter 开发，提供统一的用户体验。](https://github.com/MCDFsteve/NipaPlay-Reload)
 
 - [FreeBox: TVBox电脑版/姊妹软件，致力于TVBox功能和生态的跨平台扩展](https://github.com/kknifer7/FreeBox)
@@ -506,6 +576,15 @@ tags: []
 - [soia: High-performance cross-platform media player with HDR/Dolby Vision, WebDAV/DLNA/SMB streaming, dual subtitles, and browser remote control.](https://github.com/FengZeng/soia/#data-storage#1)
 
 - [fntv-electron: 飞牛影视PC版](https://github.com/QiaoKes/fntv-electron)
+
+
+- [jellypilot: A native Jellyfin & Emby desktop client with embedded MPV playback, built in Rust — no Electron or WebView.](https://github.com/hewel/jellypilot)
+
+- [cinebox: Native app for Windows, Linux, and Android TV for browsing a movie catalog and watching in one window. TMDB for discovery, Jackett or Prowlarr for releases, TorrServer for streaming.](https://github.com/dexsper/cinebox#install)
+
+- [marchen-player: 动漫弹幕播放器，打开本地视频、视频直链或 Jellyfin / Emby / WebDAV 上的番剧，自动匹配弹弹play 弹幕。支持 macOS、Windows、Linux 和网页版。](https://github.com/marchen-dev/marchen-player)
+
+- [torrentplayer: Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app for Windows, macOS and Linux. No servers, no accounts, no telemetry.](https://github.com/torrentplayer/torrentplayer)
 
 ### 服务
 
@@ -556,6 +635,8 @@ tags: []
 - [openreel-video: OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks.](https://github.com/Augani/openreel-video)
 
 - [cutia: An open-source, in-browser alternative to CapCut.](https://github.com/msgbyte/cutia)
+
+- [Clypra: A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native rendering, and a frame-accurate timeline — all free and open source under MIT.](https://github.com/AIEraDev/Clypra)
 
 ### 其他
 
@@ -694,6 +775,11 @@ tags: []
 
 - [MarkFlowy: The AI Markdown Editor](https://github.com/drl990114/MarkFlowy)
 
+- [velotype: Write at the speed of thought – Velotype is a high-performance native Markdown editor built with Rust and GPUI.⚡](https://github.com/manyougz/velotype)
+- [cherry-markdown: 腾讯的markdown编辑器](https://github.com/Tencent/cherry-markdown)
+
+- [Zditor](https://www.zditor.com/)
+
 ### note
 
 - [zotero：文献管理工具](https://github.com/zotero/zotero)
@@ -705,9 +791,45 @@ tags: []
 
 - [drawio-desktop](https://github.com/jgraph/drawio-desktop)
 
+### ai开源著名商业软件
+
+#### office
+
+- [genoffice: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.](https://github.com/genspark-ai/genoffice)
+
+- [Ely Office：基于Rust+GPUI的开源Office](https://office.elygpui.com/)
+
+#### Adobe套件
+
+- [photocraft: PhotoCraft: An open-source, photo editor written by scratch in pure Rust](https://github.com/storytold/photocraft)
+
+- [filmcraft: FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust](https://github.com/storytold/filmcraft)
+
+- [pdfcraft: PdfCraft: An open-source PDF reader and editor written by scratch in pure Rust](https://github.com/storytold/pdfcraft)
+
+- [artcraft: ArtCraft is an intentional crafting engine for artists, designers, and filmmakers](https://github.com/storytold/artcraft)
+
+#### 音频
+
+- [soundcraft: An open-source, clean-room reimplementation of Avid Pro Tools in pure Rust](https://github.com/storytold/soundcraft)
+
+#### cad
+
+- [cadcraft: CADCraft: computer-aided design and drafting — an open-source, clean-room AutoCAD-style app in pure Rust](https://github.com/storytold/cadcraft)
+
+- [solidcraft: SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.](https://github.com/tangency-labs/solidcraft)
+
+#### ERP/CRM 系统
+
+- [odoo: Odoo. Open Source Apps To Grow Your Business.](https://github.com/odoo/odoo)
+
 ## 游戏相关
 
 - [BeyondDimension/SteamTools: 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。可以加速steam和github网络](https://github.com/BeyondDimension/SteamTools)
+
+- [godot: 游戏引擎编辑器 Multi-platform 2D and 3D game engine](https://github.com/godotengine/godot)
+
+- [quiver-launcher: 跨平台A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.](https://github.com/QuiverLauncher/quiver-launcher)
 
 ### 模拟器
 
@@ -717,7 +839,7 @@ tags: []
 
 - [shadPS4：ps4模拟器](https://github.com/shadps4-emu/shadPS4)
 
-# 工具
+## 工具
 
 ## 键盘鼠标相关
 
@@ -808,6 +930,10 @@ tags: []
     - 支持 Find Everywhere 快速跳转
     - 支持数据加密
 
+- [shell-rs: High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding. Rust 编写、GPU 渲染的原生 SSH 客户端。](https://github.com/since2006/shell-rs)
+
+- [navop: A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI.](https://github.com/feigeCode/navop)
+
 ## 密码相关
 
 - [veracrypt：加密](https://github.com/veracrypt/VeraCrypt)
@@ -822,17 +948,18 @@ tags: []
 
 - [balena-etcher：写镜像到u盘](https://github.com/balena-io/etcher)
 
-# 浏览器
+## 浏览器
 
 - [ovobrowsersupport/ovobrowser: 源码级 Chromium 指纹内核，检测站按普通 Chrome 评分。Source-level Chromium fingerprint kernel that passes bot detection tests. Not JS injection — C++ patches compiled into the binary.](https://github.com/ovobrowsersupport/ovobrowser)
 
-# 第三方客户端
+## 第三方客户端
 
 - [netease-cloud-music-gtk：网易云音乐gtk4版](https://github.com/gmg137/netease-cloud-music-gtk)
 
 - [folia-major: 网易云音乐Electron版。专注于绚丽的歌词动画效果的第三方网易云播放器](https://github.com/chthollyphile/folia-major)
 
 - [open-orpheus: 网易云音乐Electron版](https://github.com/YUCLing/open-orpheus)
+- [Melodia: 网易云音乐的的rust and slint版](https://github.com/KenanSalar/Melodia)
 
 - [DTV: 抖音、b站、斗鱼、虎牙跨平台轻量化桌面客户端](https://github.com/chen-zeong/DTV)
 
@@ -851,13 +978,17 @@ tags: []
 
 - [coolapk-desktop: 酷安跨平台桌面版](https://github.com/daimiaopeng/coolapk-desktop)
 
-# 流行软件相关
+- [Dorion: Discord的rust tauri版](https://github.com/SpikeHD/Dorion)
+
+- [yapfast: The chat app that doesn't eat your PC. A lightweight, native Discord client in Rust.](https://github.com/yapfast/yapfast)
+
+## 流行软件相关
 
 - [DiscordChatExporter:跨平台Saves Discord chat logs to a file](https://github.com/Tyrrrz/DiscordChatExporter)
 
 - [ellermister/mybili: 哔哩哔哩收藏夹备份程序 ~ アレ 视频不见了哟！](https://github.com/ellermister/mybili)
 
-## 微信相关
+### 微信相关
 
 - [WechatRealFriends：查看有没有朋友偷偷删掉或者拉黑你](https://github.com/StrayMeteor3337/WechatRealFriends)
 
@@ -865,7 +996,7 @@ tags: []
 
 - [WeFlow: 一个本地的微信聊天记录导出和年度报告应用](https://github.com/hicccc77/WeFlow)
 
-# 金融
+## 金融
 
 - [FinceptTerminal: bloomberg的开源代替品](https://github.com/Fincept-Corporation/FinceptTerminal)
 
@@ -875,49 +1006,28 @@ tags: []
 
 - [OpenStock: 免费炫酷的股票市场应用。这是一款基于 Next.js、TailwindCSS 和 MongoDB 构建的股票市场平台，提供实时行情、图表（K 线图、热力图）、新闻资讯和个性化监控等功能，专注于数据展示与分析，不支持交易。](https://github.com/Open-Dev-Society/OpenStock)
 
-# 桌面工具
+## 地图相关
 
-- [noti: 任务完成后通知](https://github.com/variadico/noti)
+- [opengeos/RustGIS: A fast, free and open-source GIS in pure Rust.](https://github.com/opengeos/RustGIS)
 
-- [BongoCat: 🐱 跨平台互动桌宠 BongoCat，为桌面增添乐趣！](https://github.com/ayangweb/BongoCat)
-    - [Awesome-BongoCat: 🚀 汇聚优质的第三方 BongoCat 模型！](https://github.com/ayangweb/Awesome-BongoCat)
-    - [wayland-bongocat: bongocat for your desktop ₍^. .^₎](https://github.com/saatvik333/wayland-bongocat)
-- [BongoCat: 🩷 💘C × SDL3 × OpenGL, stir it up, mash it together! Bong~ Bongocat!!! Don't be shy, join here🧸: https://discord.gg/vf8jqnattk](https://github.com/vladelaina/BongoCat)
+- [stellarium：天象模拟软件](https://github.com/Stellarium/stellarium)
+    - 支持：windows、linux、macos、android、ios
 
-- [EcoPaste: 🎉跨平台的剪贴板管理工具](https://github.com/EcoPasteHub/EcoPaste)
-
-- [kando: 跨平台的饼式鼠标快捷键](https://github.com/kando-menu/kando)
-
-- [markeron: 跨平台。在当前桌面上的画标记工具，可以画各种图案。](https://github.com/ifer47/markeron)
-
-- [rubick: 跨平台的类似启动的工具箱，原则是一切皆插件。基于 electron 的开源工具箱，自由集成丰富插件。](https://github.com/rubickCenter/rubick)
-
-- [magpie: 跨平台启动器。Spotlight-style local search for everything you saved and forgot: GitHub stars, local files, images, and bookmarks. Privacy-first, no full-disk scanning, fully on-device.](https://github.com/newdee/magpie)
-
-- [WallpaperEM:WallpaperEM 是一款开源的动态壁纸引擎：浏览并下载 Steam 创意工坊（Wallpaper Engine）壁纸，一键应用到桌面。支持 视频 / GIF / 网页 / 场景（WebGL）/ 图片 五类壁纸、多显示器、托盘与全局快捷键；内置 MCP 服务，可以用 AI 直接创作壁纸工程。](https://github.com/oneincase/WallpaperEM)
-
-# 通信
+## 通信
 
 - [session：加密通信](https://getsession.org/download)
 
-# 运行windows程序
+## 运行windows程序
 
 - [winboat: 量级Windows应用运行方案来了](https://github.com/TibixDev/winboat)
     - [告别卡顿！轻量级Windows应用运行方案来了](https://mp.weixin.qq.com/s/jWL-uAb3gdf8-UXxIo6QYA)
 
 - [winpodx: Windows pod system for Linux](https://github.com/kernalix7/winpodx)
-# 其他
-
-- [timeshift](https://github.com/teejee2008/timeshift)
+## 其他
 
 - [gImageReader：ocr，但不太准确](https://github.com/manisandro/gImageReader)
 
 - [quivr：该项目利用生成式 AI 的能力，成为你的第二大脑。你可以将多种格式的文本、数据、语言和视频上传给它，之后再和它对话时，它会学习你上传的内容后回答你的问题，支持接入多种 LLM 和 Docker 一键部署。](https://github.com/QuivrHQ/quivr)
-
-- [stellarium：天象模拟软件](https://github.com/Stellarium/stellarium)
-    - 支持：windows、linux、macos、android、ios
-
-- [rubick：工具箱、启动框](https://github.com/rubickCenter/rubick)
 
 - [neko：该项目是运行在 Docker 容器中的自托管虚拟浏览器环境，为用户提供安全、隔离和功能齐全的虚拟浏览器。](https://github.com/m1k1o/neko)
 
@@ -925,11 +1035,9 @@ tags: []
 
 - [zen-desktop: 系统级广告拦截和隐私保护工具，支持 Windows、macOS 和 Linux 三大平台。](https://github.com/ZenPrivacy/zen-desktop)
 
-- [godot: 游戏引擎编辑器 Multi-platform 2D and 3D game engine](https://github.com/godotengine/godot)
-
 
 - [stretchly: 跨平台的每个一段时间强制休息。](https://github.com/hovancik/stretchly)
 
-# 类似项目
+## 类似项目
 
 - [linux 下的惬意生活](https://github.com/yangyangwithgnu/the_new_world_linux#%E7%9B%AE%E5%BD%95)

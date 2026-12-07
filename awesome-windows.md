@@ -39,6 +39,12 @@ tags: []
       * [云挂载](#云挂载)
       * [解压缩](#解压缩)
     * [markdown编辑器](#markdown编辑器)
+    * [ai开源著名商业软件](#ai开源著名商业软件)
+      * [office](#office)
+      * [Adobe套件](#adobe套件)
+      * [音频](#音频)
+      * [cad](#cad)
+      * [ERP/CRM 系统](#erpcrm-系统)
     * [终端、ssh终端](#终端ssh终端)
     * [远程相关](#远程相关)
     * [下载器](#下载器)
@@ -55,7 +61,7 @@ tags: []
     * [音乐播放器](#音乐播放器)
       * [基于平台源的音乐播放器](#基于平台源的音乐播放器)
       * [音乐下载](#音乐下载)
-    * [音频](#音频)
+    * [音频](#音频-1)
     * [输入法](#输入法)
     * [第三方客户端](#第三方客户端)
     * [流行软件相关](#流行软件相关)
@@ -203,6 +209,8 @@ tags: []
 
 - [OFGB：修改 Windows 注册表来禁用 Windows 11 系统自带的各种广告，比如开始菜单、文件资源管理器、锁屏、搜索、任务栏等位置的个性化广告。](https://github.com/xM4ddy/OFGB)
 
+- [WinRust: Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.](https://github.com/Lemxy/WinRust)
+
 ### wsl
 
 - [microsoft/wslg: 为wsl提供x或wayland图形界面](https://github.com/microsoft/wslg)
@@ -254,6 +262,8 @@ tags: []
 
 - [LiteMonitor: 一款轻量、可定制的开源桌面硬件监控软件 — 实时监测 CPU、GPU、内存、磁盘、网络等系统性能。支持横竖屏显示、多语言、主题切换、透明度显示、三色报警，界面简洁且高度可配置。](https://github.com/Diorser/LiteMonitor)
 
+- [Resource Radar - Free Claude and Codex 5h 7d Quota and Windows System Metrics Monitor](https://resourceradar.app/)
+
 ### 存储相关
 
 - [windirstat: 用几何方块显示文件夹占用多少空间](https://github.com/windirstat/windirstat)
@@ -271,6 +281,8 @@ tags: []
 - [TaskExplorer: 强大的 Windows 任务管理器。这是一款适用于 Windows 平台的高级任务管理工具，相比系统自带的任务管理器，能够实时显示更详细的进程信息，包括线程堆栈、文件句柄和网络连接等。](https://github.com/DavidXanatos/TaskExplorer)
 
 - [Process Lasso：任务管理器](https://bitsum.com/)
+
+- [Argus: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.](https://github.com/Ray-lea/Argus)
 
 ## 逆向
 
@@ -307,6 +319,8 @@ tags: []
     - [Awesome-BongoCat: 🚀 汇聚优质的第三方 BongoCat 模型！](https://github.com/ayangweb/Awesome-BongoCat)
 
 - [BongoCat: 🩷 💘C × SDL3 × OpenGL, stir it up, mash it together! Bong~ Bongocat!!! Don't be shy, join here🧸: https://discord.gg/vf8jqnattk](https://github.com/vladelaina/BongoCat)
+
+- [KuroCat: KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）](https://github.com/chanke17/KuroCat)
 
 - [DeskBox: 让 Windows 桌面井然有序。这是一款开源的 Windows 桌面整理工具，为桌面加入具有 Windows 原生质感的文件格子和日常工具。它内置待办、随记、搜索、天气和音乐控制等小组件，支持映射现有文件夹、自动整理桌面文件和 QuickLook 预览等功能。WinUI 3开发。](https://github.com/Tianyu199509/DeskBox)
 
@@ -399,6 +413,7 @@ tags: []
 #### 文件转换
 
 - [flyingmouse-format: 飞鼠格式 FlyingMouse Format - Windows 免费文件格式转换工具（离线可用，内置 FFmpeg/LibreOffice/Poppler/Tesseract）。图片/文档/表格/PPT/PDF/音视频/WPS 格式互转 + OCR + 批量转换；音频仅支持普通格式。作者：牢蜂（LaoFeng）｜仅供个人免费使用，禁止商业售卖/转卖/套壳](https://github.com/LaoFeng-mouse/flyingmouse-format)
+- [Filee: 通过鼠标轮盘的交互方式实现文件转换](https://github.com/KnifeLemon/Filee)
 
 #### 清理相关
 
@@ -438,6 +453,8 @@ tags: []
 
 [Longyuyeee/long_Decompress: 全世界最好的解压缩神器](https://github.com/Longyuyeee/long_Decompress)
 
+
+- [hatchzip: HatchZip is a free, open-source archive extractor for Windows, macOS and Linux that extracts ZIP, 7z, RAR, tar and split archives in place, so it needs free space for the extracted files only. Desktop app and CLI.](https://github.com/xevrion/hatchzip)
 ### markdown编辑器
 
 - [joplin: 跨平台markdown编辑器](https://github.com/laurent22/joplin)
@@ -450,6 +467,36 @@ tags: []
 
 - [ColaMD: 跨平台markdown编辑器](https://github.com/marswaveai/ColaMD)
 - [Gmark: 跨平台Rust + GPUI 打造的本地优先桌面编辑器：支持 Markdown、纯文本、JSON/JSONL、CSV/TSV，提供 Live/Source/Split/Preview、大文件按需读取、结构化视图、工作区搜索及 HTML/PNG/PDF 导出。](https://github.com/kongweiguang/Gmark)
+
+### ai开源著名商业软件
+
+#### office
+
+- [genoffice: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.](https://github.com/genspark-ai/genoffice)
+
+- [Ely Office：基于Rust+GPUI的开源Office](https://office.elygpui.com/)
+
+#### Adobe套件
+
+- [photocraft: PhotoCraft: An open-source, photo editor written by scratch in pure Rust](https://github.com/storytold/photocraft)
+
+- [filmcraft: FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust](https://github.com/storytold/filmcraft)
+
+- [pdfcraft: PdfCraft: An open-source PDF reader and editor written by scratch in pure Rust](https://github.com/storytold/pdfcraft)
+
+- [artcraft: ArtCraft is an intentional crafting engine for artists, designers, and filmmakers](https://github.com/storytold/artcraft)
+
+#### 音频
+
+- [soundcraft: An open-source, clean-room reimplementation of Avid Pro Tools in pure Rust](https://github.com/storytold/soundcraft)
+
+#### cad
+
+- [cadcraft: CADCraft: computer-aided design and drafting — an open-source, clean-room AutoCAD-style app in pure Rust](https://github.com/storytold/cadcraft)
+
+#### ERP/CRM 系统
+
+- [odoo: Odoo. Open Source Apps To Grow Your Business.](https://github.com/odoo/odoo)
 
 ### 终端、ssh终端
 
@@ -489,6 +536,7 @@ tags: []
 
 - [ab-download-manager：类似idm的下载器](https://github.com/amir1376/ab-download-manager)
 
+- [misterdownloadmanager: misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux](https://github.com/anefzaoui/misterdownloadmanager)
 
 - [Tixati：跨平台的下载器，可以代替迅雷](https://tixati.com/)
 
@@ -504,6 +552,8 @@ tags: []
 
 - [rayburst: 跨平台下载器。使用 Aria2 Next 作为下载引擎，这是一个维护的 aria2 分支](https://github.com/AnInsomniacy/rayburst)
 
+- [prism-download-manager: The fast, beautiful, open-source download manager for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, crash-safe resume.](https://github.com/FortoGraphy/prism-download-manager)
+
 #### 支持下载各种平台的下载器
 
 - [ytDownloader: gui下载器，支持数百种平台如youtube、bilibli等](https://github.com/aandrew-me/ytDownloader)
@@ -511,6 +561,8 @@ tags: []
 - [videdown: 跨平台Videdown 是一款现代化的开源视频下载工具，让你可以从抖音 小红书 B站 YT Instagram等网站下载无水印高清视频](https://github.com/cshuangyy/videdown)
 
 - [res-downloader: 嗅探抓取资源。视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!](https://github.com/putyy/res-downloader?tab=readme-ov-file)
+
+- [clipvault-video-downloader: 跨平台Free, open-source video downloader for YouTube, TikTok, Instagram and 1000+ sites: 8K video, MP3 with cover art, TikTok without watermark, playlists and subtitles. No ads, no account.](https://github.com/quakeraikagearm/clipvault-video-downloader)
 
 ### 手机与电脑交互
 
@@ -579,6 +631,12 @@ tags: []
 - [fntv-electron: 飞牛影视PC版](https://github.com/QiaoKes/fntv-electron)
 
 - [小幻影视：支持本地/115/Alist/SMB/WebDAV/Emby/Jellyfin/Plex的播放器](https://apps.microsoft.com/detail/9nb0h051m4v4?hl=zh-CN&gl=CN)
+
+- [Transub-Player: Open a video. Subtitles follow. Windows player with live dual-language subtitles.](https://github.com/dlsandy/Transub-Player)
+
+- [cinebox: Native app for Windows, Linux, and Android TV for browsing a movie catalog and watching in one window. TMDB for discovery, Jackett or Prowlarr for releases, TorrServer for streaming.](https://github.com/dexsper/cinebox#install)
+
+- [marchen-player: 动漫弹幕播放器，打开本地视频、视频直链或 Jellyfin / Emby / WebDAV 上的番剧，自动匹配弹弹play 弹幕。支持 macOS、Windows、Linux 和网页版。](https://github.com/marchen-dev/marchen-player)
 
 #### 字幕
 
@@ -707,6 +765,8 @@ tags: []
 - [RHI: 一键为游戏开启 HDR 的工具。这是一款 Windows 的游戏画质增强工具，能够自动扫描游戏并一键安装 ReShade 和对应的 HDR 模组，支持切换 DLSS 版本、自动开关系统 HDR、限制帧率和管理 NVIDIA 驱动配置。](https://github.com/RankFTW/RHI)
 
 - [GameLingo：汉化翻译游戏](https://www.gamelingo.cn/)
+
+- [quiver-launcher: 跨平台A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.](https://github.com/QuiverLauncher/quiver-launcher)
 
 #### Steam相关
 

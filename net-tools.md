@@ -100,6 +100,7 @@ tags: []
     * [Sniffnet：统计流量的gui网络工具](#sniffnet统计流量的gui网络工具)
     * [vmessping：可以ping vmess://的地址](#vmessping可以ping-vmess的地址)
     * [trippy（rust编写的tui，结合ping和traceroute）](#trippyrust编写的tui结合ping和traceroute)
+    * [sping（代替ping）支持http](#sping代替ping支持http)
     * [nping(代替 ping)](#nping代替-ping)
     * [hping](#hping)
     * [端口转发/内网穿透](#端口转发内网穿透)
@@ -126,6 +127,7 @@ tags: []
     * [tcptraceroute](#tcptraceroute)
     * [opentrace: traceroute 跨平台gui版](#opentrace-traceroute-跨平台gui版)
     * [ttl: rust写的tui 比traceroute和mtr更强](#ttl-rust写的tui-比traceroute和mtr更强)
+    * [trippy: rust写的tui 比traceroute和mtr更强](#trippy-rust写的tui-比traceroute和mtr更强)
     * [防火墙](#防火墙)
       * [iptables](#iptables)
         * [基本命令](#基本命令-1)
@@ -139,7 +141,9 @@ tags: []
         * [基本命令](#基本命令-2)
         * [复杂规则](#复杂规则)
       * [iptables和NAT](#iptables和nat)
-    * [TCP_Wrappers（第二层防火墙）](#tcp_wrappers第二层防火墙)
+      * [TCP_Wrappers（第二层防火墙）](#tcp_wrappers第二层防火墙)
+      * [opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.](#opensnitch-opensnitch-is-a-gnulinux-interactive-application-firewall-inspired-by-little-snitch)
+      * [GeoNetMon: Open Source GUI Network monitor and interactive per-app firewall for Linux — live connections, GeoIP, allow/deny prompts, blocklists.](#geonetmon-open-source-gui-network-monitor-and-interactive-per-app-firewall-for-linux--live-connections-geoip-allowdeny-prompts-blocklists)
   * [数据链路层](#数据链路层)
     * [ethtool](#ethtool)
     * [arp](#arp)
@@ -1562,6 +1566,10 @@ ngrep -d any port 853
 
 ### [trippy（rust编写的tui，结合ping和traceroute）](https://github.com/fujiapple852/trippy)
 
+### [sping（代替ping）支持http](https://gitlab.com/dseltzer/sping)
+
+- [sping: A modern, cross-platform ping with real-time diagnostics, network context, quality scoring, and multi-target monitoring.](https://github.com/LambdaBytes/sping)
+
 ### nping(代替 ping)
 
 | 参数 | 操作       |
@@ -2007,6 +2015,9 @@ tcptraceroute 命令与 traceroute 基本上是一样的，只是它能够绕过
 ### [opentrace: traceroute 跨平台gui版](https://github.com/Archeb/opentrace)
 
 ### [ttl: rust写的tui 比traceroute和mtr更强](https://github.com/lance0/ttl)
+
+
+### [trippy: rust写的tui 比traceroute和mtr更强](https://github.com/fujiapple852/trippy)
 
 ### 防火墙
 
@@ -2856,7 +2867,7 @@ firewall-cmd --zone=public --add-rich-rule 'rule family=ipv4 forward-port port=8
     |---------------------|           |---------------------|
     ```
 
-### TCP_Wrappers（第二层防火墙）
+#### TCP_Wrappers（第二层防火墙）
 
 - [SRE运维实践记：Linux的第二层防火墙—TCP_Wrappers](https://mp.weixin.qq.com/s/VnlKNUuH6YMXEt9QlQLHQw)
 
@@ -2920,6 +2931,10 @@ yum install tcp_wrappers
     vi /etc/hosts.deny
     sshd : ALL: spawn (echo "Security notice from host $(/bin/hostname)" | /bin/mail -s "reject %d-%h ssh" root)
     ```
+
+#### [opensnitch: OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.](https://github.com/evilsocket/opensnitch)
+
+#### [GeoNetMon: Open Source GUI Network monitor and interactive per-app firewall for Linux — live connections, GeoIP, allow/deny prompts, blocklists.](https://github.com/jegly/GeoNetMon#1)
 
 ## 数据链路层
 

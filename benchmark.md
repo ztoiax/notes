@@ -75,6 +75,7 @@ tags: []
   * [masscan](#masscan)
   * [nload：实时查看网络流量的工具，能够显示出入口和出口的带宽使用情况。](#nload实时查看网络流量的工具能够显示出入口和出口的带宽使用情况)
   * [iftop](#iftop)
+  * [bandwhich: rust版iftop](#bandwhich-rust版iftop)
   * [nethogs](#nethogs)
   * [bmon](#bmon)
   * [speedometer](#speedometer)
@@ -122,6 +123,9 @@ tags: []
   * [pspy：无需 Root 权限实时监控 Linux 进程的工具。这是一款无需 root 权限即可实时监控 Linux 系统中所有用户运行的命令、计划任务等进程活动。它通过遍历 /proc 收集进程信息和监听文件系统事件，能够实时捕捉新启动的进程和短命进程，适用于 CTF 竞赛、渗透测试和安全审计等场景。](#pspy无需-root-权限实时监控-linux-进程的工具这是一款无需-root-权限即可实时监控-linux-系统中所有用户运行的命令计划任务等进程活动它通过遍历-proc-收集进程信息和监听文件系统事件能够实时捕捉新启动的进程和短命进程适用于-ctf-竞赛渗透测试和安全审计等场景)
   * [PCtrl: tui和gui](#pctrl-tui和gui)
   * [process-lasso-linux: Linux process manager with CPU affinity rules, ProBalance, and Gaming Mode CPU parking (mirrors gamemoderun)](#process-lasso-linux-linux-process-manager-with-cpu-affinity-rules-probalance-and-gaming-mode-cpu-parking-mirrors-gamemoderun)
+  * [purrtop: A colorful system monitor and task manager for Linux, built with Rust and GPUI Kit.](#purrtop-a-colorful-system-monitor-and-task-manager-for-linux-built-with-rust-and-gpui-kit)
+  * [Open-Task-Manager: A fast, open-source process & performance monitor — the Windows 11 Task Manager layout, rebuilt with Tauri and Rust instead of Electron.](#open-task-manager-a-fast-open-source-process--performance-monitor--the-windows-11-task-manager-layout-rebuilt-with-tauri-and-rust-instead-of-electron)
+  * [pachtop: Pachtop - a more modern system monitor 🚀](#pachtop-pachtop---a-more-modern-system-monitor-)
 * [开机](#开机)
   * [bootchart](#bootchart)
 * [Special file system](#special-file-system)
@@ -145,6 +149,7 @@ tags: []
   * [gmonitor](#gmonitor)
   * [torch-performance-test-data：gpu FP32, FP16, BF16, FP8 基准测试。并且有网页天梯排行榜](#torch-performance-test-datagpu-fp32-fp16-bf16-fp8-基准测试并且有网页天梯排行榜)
   * [gpu-hot: 🔥 Real-time NVIDIA GPU dashboard](#gpu-hot--real-time-nvidia-gpu-dashboard)
+  * [LACT: Linux GPU Configuration And Monitoring Tool](#lact-linux-gpu-configuration-and-monitoring-tool)
 * [压力测试](#压力测试)
   * [phoronix-test-suite: The Phoronix Test Suite open-source, cross-platform automated testing/benchmarking software.](#phoronix-test-suite-the-phoronix-test-suite-open-source-cross-platform-automated-testingbenchmarking-software)
 * [Debug](#debug)
@@ -1329,6 +1334,8 @@ masscan -c /tmp/xxx.conf --rate 1000
 
 ![image](./Pictures/benchmark/iftop.avif)
 
+## [bandwhich: rust版iftop](https://github.com/imsnif/bandwhich)
+
 ## nethogs
 
 ![image](./Pictures/benchmark/1.avif)
@@ -1920,6 +1927,12 @@ htop -p 20316
 
 ## [process-lasso-linux: Linux process manager with CPU affinity rules, ProBalance, and Gaming Mode CPU parking (mirrors gamemoderun)](https://github.com/franzjeger/process-lasso-linux)
 
+## [purrtop: A colorful system monitor and task manager for Linux, built with Rust and GPUI Kit.](https://github.com/pinkpixel-dev/purrtop)
+
+## [Open-Task-Manager: A fast, open-source process & performance monitor — the Windows 11 Task Manager layout, rebuilt with Tauri and Rust instead of Electron.](https://github.com/sabaoongfx/open-task-manager#install)
+
+## [pachtop: Pachtop - a more modern system monitor 🚀](https://github.com/pacholoamit/pachtop)
+
 # 开机
 
 ## bootchart
@@ -2095,6 +2108,8 @@ nvidia-smi pmon -i 0 -s u -o T
 - [网页天梯排行榜](https://perf.svcfusion.com/)
 
 ## [gpu-hot: 🔥 Real-time NVIDIA GPU dashboard](https://github.com/psalias2006/gpu-hot)
+
+## [LACT: Linux GPU Configuration And Monitoring Tool](https://github.com/ilya-zlobintsev/LACT)
 
 # 压力测试
 

@@ -24,6 +24,11 @@ tags: []
   * [terax-ai: Lightweight (7MB) Terminal-first AI-native dev workspace](#terax-ai-lightweight-7mb-terminal-first-ai-native-dev-workspace)
   * [tuios: Terminal UI OS (Terminal Multiplexer)](#tuios-terminal-ui-os-terminal-multiplexer)
   * [ashell: 跨平台ashell is a modern, fast, GPUI Component-based desktop terminal client written in Rust.](#ashell-跨平台ashell-is-a-modern-fast-gpui-component-based-desktop-terminal-client-written-in-rust)
+  * [tty7: The terminal that outlives its window. Shells survive quitting the app, agents can drive other agents, and remote machines work the same way. Pure Rust, GPU-rendered.](#tty7-the-terminal-that-outlives-its-window-shells-survive-quitting-the-app-agents-can-drive-other-agents-and-remote-machines-work-the-same-way-pure-rust-gpu-rendered)
+  * [termy: The terminal, at full speed ⚡](#termy-the-terminal-at-full-speed-)
+  * [Otty — A native, beautiful terminal app](#otty--a-native-beautiful-terminal-app)
+  * [ELYTerminal: A terminal on GPUI and Ely components](#elyterminal-a-terminal-on-gpui-and-ely-components)
+  * [foot: A fast, lightweight and minimalistic Wayland terminal emulator - Codeberg.org](#foot-a-fast-lightweight-and-minimalistic-wayland-terminal-emulator---codebergorg)
 * [File Browser](#file-browser)
   * [ranger](#ranger)
   * [visidata: 支持查看sqlite的文件管理器](#visidata-支持查看sqlite的文件管理器)
@@ -38,11 +43,23 @@ tags: []
   * [clifm: 💾 The shell-like, command line terminal file manager](#clifm--the-shell-like-command-line-terminal-file-manager)
   * [filebrowser: 即使文件浏览器，也是文件服务器。支持在线播放视频和音频](#filebrowser-即使文件浏览器也是文件服务器支持在线播放视频和音频)
   * [eddy: 加密文件，不支持加密文件夹](#eddy-加密文件不支持加密文件夹)
+  * [rada-fm: 先计划后执行（看清自己的操作会导致什么行为），支持撤销](#rada-fm-先计划后执行看清自己的操作会导致什么行为支持撤销)
 * [File](#file)
+  * [uutils/coreutils: Cross-platform Rust rewrite of the GNU coreutils](#uutilscoreutils-cross-platform-rust-rewrite-of-the-gnu-coreutils)
+  * [uutils/findutils: Rust implementation of findutils](#uutilsfindutils-rust-implementation-of-findutils)
+  * [uutils/diffutils: Drop-in replacement of diffutils in Rust](#uutilsdiffutils-drop-in-replacement-of-diffutils-in-rust)
+  * [uutils/util-linux: Rust reimplementation of the util-linux project](#uutilsutil-linux-rust-reimplementation-of-the-util-linux-project)
+  * [uutils/procps: Rust reimplementation of the procps project](#uutilsprocps-rust-reimplementation-of-the-procps-project)
+  * [uutils/shadow: Memory-safe Rust reimplementation of Linux shadow-utils (useradd, passwd, groupadd, etc.)](#uutilsshadow-memory-safe-rust-reimplementation-of-linux-shadow-utils-useradd-passwd-groupadd-etc)
+  * [sudo-rs: A memory safe implementation of sudo and su.](#sudo-rs-a-memory-safe-implementation-of-sudo-and-su)
+  * [ntpd-rs: A full-featured implementation of the Network Time Protocol, including NTS support.](#ntpd-rs-a-full-featured-implementation-of-the-network-time-protocol-including-nts-support)
+  * [zig版的coreutils](#zig版的coreutils)
   * [magika: google开发的ai识别文件，正确率99%](#magika-google开发的ai识别文件正确率99)
   * [mmv：批量命名mv](#mmv批量命名mv)
   * [cpx: instead cp。拷贝文件时带进度条，支持并发拷贝和断点续传 ](#cpx-instead-cp拷贝文件时带进度条支持并发拷贝和断点续传-)
+  * [bcmr: Better Copy Move Remove — A modern, agent-friendly CLI tool for file operations with progress display, resume & verify, parallel SSH transfers, NDJSON streaming output, and shell integration](#bcmr-better-copy-move-remove--a-modern-agent-friendly-cli-tool-for-file-operations-with-progress-display-resume--verify-parallel-ssh-transfers-ndjson-streaming-output-and-shell-integration)
   * [[advcpmv: instead cp, my(https://github.com/jarun/advcpmv)](#advcpmv-instead-cp-myhttpsgithubcomjarunadvcpmv)
+  * [bfs: A breadth-first version of the UNIX find command](#bfs-a-breadth-first-version-of-the-unix-find-command)
   * [fd: instead find](#fd-instead-find)
   * [tmsu: taging file and mount tag file](#tmsu-taging-file-and-mount-tag-file)
   * [massren: using editor rename file](#massren-using-editor-rename-file)
@@ -79,6 +96,7 @@ tags: []
   * [tp：tui实时输出基础命令。如find、grep、jq等](#tptui实时输出基础命令如findgrepjq等)
   * [docfd：tui的grep。支持fuzzy](#docfdtui的grep支持fuzzy)
   * [viddy:instead watch](#viddyinstead-watch)
+  * [hwatch: hwatch: alternative watch command with history, diff view, JSONL logging, and change hooks. since 2018.](#hwatch-hwatch-alternative-watch-command-with-history-diff-view-jsonl-logging-and-change-hooks-since-2018)
   * [eza：highlight ls](#ezahighlight-ls)
   * [exa：highlight ls.很久没更新了，建议使用eza](#exahighlight-ls很久没更新了建议使用eza)
   * [erd：highlight ls](#erdhighlight-ls)
@@ -98,6 +116,7 @@ tags: []
   * [skim：rust 版fzf](#skimrust-版fzf)
   * [zf：zig版fzf](#zfzig版fzf)
   * [hunk: Review-first terminal diff viewer for agentic coders](#hunk-review-first-terminal-diff-viewer-for-agentic-coders)
+  * [omnidiff: Fast, robust, accurate diffing](#omnidiff-fast-robust-accurate-diffing)
   * [diff-so-fancy：highlight git diff](#diff-so-fancyhighlight-git-diff)
   * [riff：instead diff](#riffinstead-diff)
   * [icdiff：instead diff](#icdiffinstead-diff)
@@ -130,6 +149,7 @@ tags: []
   * [dust](#dust)
     * [instead du](#instead-du)
   * [gdu：tui模式的du](#gdutui模式的du)
+  * [dua-cli: View disk space usage and delete unwanted data, fast.](#dua-cli-view-disk-space-usage-and-delete-unwanted-data-fast)
 * [process](#process)
   * [witr: 查看进程背后的启动参数、父进程链、启动时间等](#witr-查看进程背后的启动参数父进程链启动时间等)
   * [px：instead ps、top](#pxinstead-pstop)
@@ -140,6 +160,7 @@ tags: []
   * [devbox：隔离空间运行](#devbox隔离空间运行)
   * [nq：轻量级命令行队列工具，用户可以将任务添加到队列中，并在后台按顺序执行。](#nq轻量级命令行队列工具用户可以将任务添加到队列中并在后台按顺序执行)
   * [tre: instead tree](#tre-instead-tree)
+  * [rip: Fuzzy find and kill processes from your terminal](#rip-fuzzy-find-and-kill-processes-from-your-terminal)
 * [net](#net)
   * [curlconverter：将curl转换为编程语言的代码](#curlconverter将curl转换为编程语言的代码)
   * [prettyping: instead ping](#prettyping-instead-ping)
@@ -249,6 +270,7 @@ tags: []
   * [nemu：qemu的tui](#nemuqemu的tui)
   * [osqueryi：使用sql语句查询操作系统](#osqueryi使用sql语句查询操作系统)
   * [isd：systemd tui](#isdsystemd-tui)
+  * [systemctl-tui: A fast, simple TUI for interacting with systemd services and their logs](#systemctl-tui-a-fast-simple-tui-for-interacting-with-systemd-services-and-their-logs)
   * [gocron: 代替cron，并提供web界面](#gocron-代替cron并提供web界面)
   * [cronboard: cron tui](#cronboard-cron-tui)
   * [tufw: ufw防火墙的tui](#tufw-ufw防火墙的tui)
@@ -366,6 +388,16 @@ tags: []
 
 ## [ashell: 跨平台ashell is a modern, fast, GPUI Component-based desktop terminal client written in Rust.](https://github.com/rust-kotlin/ashell)
 
+## [tty7: The terminal that outlives its window. Shells survive quitting the app, agents can drive other agents, and remote machines work the same way. Pure Rust, GPU-rendered.](https://github.com/l0ng-ai/tty7)
+
+## [termy: The terminal, at full speed ⚡](https://github.com/lassejlv/termy)
+
+## [Otty — A native, beautiful terminal app](https://otty.sh/)
+
+## [ELYTerminal: A terminal on GPUI and Ely components](https://github.com/ELY-Open-Source/ELYTerminal)
+
+## [foot: A fast, lightweight and minimalistic Wayland terminal emulator - Codeberg.org](https://codeberg.org/dnkl/foot)
+
 # File Browser
 
 ## [ranger](https://github.com/ranger/ranger)
@@ -412,7 +444,27 @@ sudo make O_NERD=1
 
 ## [eddy: 加密文件，不支持加密文件夹](https://github.com/70sh1/eddy)
 
+## [rada-fm: 先计划后执行（看清自己的操作会导致什么行为），支持撤销](https://github.com/FormikaDesk/rada-fm)
+
 # File
+
+## [uutils/coreutils: Cross-platform Rust rewrite of the GNU coreutils](https://github.com/uutils/coreutils)
+
+## [uutils/findutils: Rust implementation of findutils](https://github.com/uutils/findutils)
+
+## [uutils/diffutils: Drop-in replacement of diffutils in Rust](https://github.com/uutils/diffutils)
+
+## [uutils/util-linux: Rust reimplementation of the util-linux project](https://github.com/uutils/util-linux)
+
+## [uutils/procps: Rust reimplementation of the procps project](https://github.com/uutils/procps)
+
+## [uutils/shadow: Memory-safe Rust reimplementation of Linux shadow-utils (useradd, passwd, groupadd, etc.)](https://github.com/uutils/shadow)
+
+## [sudo-rs: A memory safe implementation of sudo and su.](https://github.com/trifectatechfoundation/sudo-rs)
+
+## [ntpd-rs: A full-featured implementation of the Network Time Protocol, including NTS support.](https://github.com/pendulum-project/ntpd-rs)
+
+## [zig版的coreutils](https://gitlab.com/renich/coreutilz)
 
 ## [magika: google开发的ai识别文件，正确率99%](https://github.com/google/magika)
 
@@ -421,12 +473,16 @@ sudo make O_NERD=1
 - [运维漫谈：比mv命令更强大！教你如何在Linux用mmv命令实现高级文件重命名](https://mp.weixin.qq.com/s/Y-Q4XyYOfhjx1cSUWOv0-w)
 ## [cpx: instead cp。拷贝文件时带进度条，支持并发拷贝和断点续传 ](https://github.com/11happy/cpx)
 
+## [bcmr: Better Copy Move Remove — A modern, agent-friendly CLI tool for file operations with progress display, resume & verify, parallel SSH transfers, NDJSON streaming output, and shell integration](https://github.com/Bengerthelorf/bcmr)
+
 ## [advcpmv: instead cp, my(https://github.com/jarun/advcpmv)
 
 ```sh
 alias mv="advmv -g"
 alias cp="advcp -g"
 ```
+
+## [bfs: A breadth-first version of the UNIX find command](https://github.com/tavianator/bfs)
 
 ## [fd: instead find](https://github.com/sharkdp/fd)
 
@@ -590,6 +646,7 @@ ls *.js | entr -r node app.js
 
 ## [docfd：tui的grep。支持fuzzy](https://github.com/darrenldl/docfd)
 ## [viddy:instead watch](https://github.com/sachaos/viddy)
+## [hwatch: hwatch: alternative watch command with history, diff view, JSONL logging, and change hooks. since 2018.](https://github.com/blacknon/hwatch)
 
 ## [eza：highlight ls](https://github.com/eza-community/eza)
 ## [exa：highlight ls.很久没更新了，建议使用eza](https://github.com/ogham/exa)
@@ -644,6 +701,8 @@ fzf -e
 ## [zf：zig版fzf](https://github.com/natecraddock/zf)
 
 ## [hunk: Review-first terminal diff viewer for agentic coders](https://github.com/modem-dev/hunk)
+
+## [omnidiff: Fast, robust, accurate diffing](https://github.com/ivankovic/omnidiff)
 
 ## [diff-so-fancy：highlight git diff](https://github.com/so-fancy/diff-so-fancy)
 
@@ -771,6 +830,10 @@ ls filename | sad '1' '2' | delta
 
 ## [gdu：tui模式的du](https://github.com/dundee/gdu)
 
+## [dua-cli: View disk space usage and delete unwanted data, fast.](https://github.com/Byron/dua-cli)
+
+- [diskonaut: Terminal disk space navigator 🔭](https://github.com/imsnif/diskonaut)
+
 # process
 
 ## [witr: 查看进程背后的启动参数、父进程链、启动时间等](https://github.com/pranshuparmar/witr)
@@ -805,6 +868,8 @@ devbox shell
 ## [nq：轻量级命令行队列工具，用户可以将任务添加到队列中，并在后台按顺序执行。](https://github.com/leahneukirchen/nq)
 
 ## [tre: instead tree](https://github.com/dduan/tre)
+
+## [rip: Fuzzy find and kill processes from your terminal](https://github.com/cesarferreira/rip)
 
 # net
 
@@ -1459,6 +1524,8 @@ SELECT DISTINCT processes.name, listening_ports.port, processes.pid
 ```sh
 pip install isd-tui
 ```
+
+## [systemctl-tui: A fast, simple TUI for interacting with systemd services and their logs](https://github.com/rgwood/systemctl-tui)
 
 ## [gocron: 代替cron，并提供web界面](https://github.com/go-co-op/gocron)
 

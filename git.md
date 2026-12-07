@@ -63,6 +63,7 @@ tags: []
     * [gitfolio: 一个类似 Gitea 的 Git 仓库管理系统，采用 Go 语言开发。](#gitfolio-一个类似-gitea-的-git-仓库管理系统采用-go-语言开发)
     * [git-Agent：开源的跨平台 Git 桌面客户端，将工作区、提交历史、差异审查、三方合并放在一个窗口，支持 AI 功能。](#git-agent开源的跨平台-git-桌面客户端将工作区提交历史差异审查三方合并放在一个窗口支持-ai-功能)
     * [tuicr: 方便在终端里做代码审查的工具。这是一款支持 Vim 快捷键的终端代码审查工具，可在命令行中连续浏览所有变更并添加评论。评论可作为正式 Review 一键提交至 GitHub、GitLab 或 Bitbucket，也能导出为 Markdown，兼容 git、jj 和 Mercurial。](#tuicr-方便在终端里做代码审查的工具这是一款支持-vim-快捷键的终端代码审查工具可在命令行中连续浏览所有变更并添加评论评论可作为正式-review-一键提交至-githubgitlab-或-bitbucket也能导出为-markdown兼容-gitjj-和-mercurial)
+    * [GitComet: GitComet is fastest open source user interface for GIT workflows](#gitcomet-gitcomet-is-fastest-open-source-user-interface-for-git-workflows)
 * [其他版本控制系统](#其他版本控制系统)
   * [repo：google的git](#repogoogle的git)
   * [VFSForGit：微软的git](#vfsforgit微软的git)
@@ -978,6 +979,8 @@ git diff | diffnav
 ### [git-Agent：开源的跨平台 Git 桌面客户端，将工作区、提交历史、差异审查、三方合并放在一个窗口，支持 AI 功能。](https://github.com/adoin/git-Agent)
 
 ### [tuicr: 方便在终端里做代码审查的工具。这是一款支持 Vim 快捷键的终端代码审查工具，可在命令行中连续浏览所有变更并添加评论。评论可作为正式 Review 一键提交至 GitHub、GitLab 或 Bitbucket，也能导出为 Markdown，兼容 git、jj 和 Mercurial。](https://github.com/agavra/tuicr)
+
+### [GitComet: GitComet is fastest open source user interface for GIT workflows](https://github.com/Auto-Explore/GitComet)
 
 # 其他版本控制系统
 ## repo：google的git

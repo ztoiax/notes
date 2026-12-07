@@ -92,7 +92,7 @@ tags: []
   * [植物](#植物)
   * [运动](#运动)
   * [健康](#健康)
-  * [食品和食品安全](#食品和食品安全)
+  * [食品和食品安全和餐饮](#食品和食品安全和餐饮)
   * [美食探店](#美食探店)
   * [旅游](#旅游)
   * [买菜](#买菜)
@@ -1587,6 +1587,9 @@ RabbitMQ实战指南》作者
 
 - 折腾linux相关
 
+    - [沙漠在逃](https://space.bilibili.com/52374219)
+        > rust周报和其他相关
+
     - [OS视界](https://space.bilibili.com/1918016728)
         > linux最新新闻、开源咨询
 
@@ -1997,7 +2000,7 @@ RabbitMQ实战指南》作者
     - 营养师顾中一
     - 营养素王思露
 
-## 食品和食品安全
+## 食品和食品安全和餐饮
 
 - bilibili
     - [林画同学](https://space.bilibili.com/382759805)
@@ -2010,6 +2013,8 @@ RabbitMQ实战指南》作者
     - [少伟博士话饮食](https://space.bilibili.com/515059146)
 
     - [老爸评测](https://space.bilibili.com/347667464)
+
+    - [勇哥餐饮避坑指南](https://space.bilibili.com/37938807)
 
 - 微信公众号
     - 刘少伟教授
@@ -2218,6 +2223,12 @@ RabbitMQ实战指南》作者
 
     - [42手册](https://space.bilibili.com/3493128782744453)
         > 影视评论、哲学解读
+
+    - [食影双修](https://space.bilibili.com/39392104/upload/video)
+        > 电影长视频深度解说
+
+    - [风过大泽](https://space.bilibili.com/550515990)
+        > 电影长视频深度解说
 
 - 微信公众号
 
@@ -2992,6 +3003,8 @@ RabbitMQ实战指南》作者
 
     - [巫师财经](https://space.bilibili.com/472747194)
 
+    - [青松财经](https://space.bilibili.com/3546738447092174)
+
 - 微信公众号
 
     - 房地产
@@ -3147,6 +3160,8 @@ RabbitMQ实战指南》作者
 
     - [卢克文工作室](https://www.bilibili.com/video/BV1bUwGe1Eew)
 
+    - [晚点LatePost](https://space.bilibili.com/478559884)
+
     - [知库](https://space.bilibili.com/3546885910432596)
 
     - [动新闻](https://space.bilibili.com/482843134/upload/video)
@@ -3176,6 +3191,8 @@ RabbitMQ实战指南》作者
 
     - [十厂长啊](https://space.bilibili.com/3546694587255191)
         > 各国政治和真实民情
+
+    - [亚里士飞德ArisFatal](https://space.bilibili.com/3546801682516519)
 
     - [广州禁毒](https://space.bilibili.com/443285454)
         > 预防毒品
@@ -3209,6 +3226,8 @@ RabbitMQ实战指南》作者
     - 云头条
         > it项目，it职场
 
+    - 动察Beating
+        > it、ai相关的新闻和人物故事
     - 睡前人间
         > 睡前消息文字版
 

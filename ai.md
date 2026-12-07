@@ -61,7 +61,7 @@ tags: []
     * [ai视频剪辑](#ai视频剪辑)
     * [ai图片和视频帧语义搜索](#ai图片和视频帧语义搜索)
   * [ai语音、音乐](#ai语音音乐)
-    * [语音转文字](#语音转文字)
+    * [语音转文字（ASR）](#语音转文字asr)
     * [文字转语音](#文字转语音)
     * [ai作曲（文字生成音乐、图片生成音乐）](#ai作曲文字生成音乐图片生成音乐)
     * [ai声音克隆（tts），可以实现让电影里的演员的英文配音变成国语](#ai声音克隆tts可以实现让电影里的演员的英文配音变成国语)
@@ -88,11 +88,12 @@ tags: []
     * [agent终端](#agent终端)
     * [agent gui客户端](#agent-gui客户端)
     * [claude-code](#claude-code)
+    * [大厂推出的agent办公](#大厂推出的agent办公)
     * [编排工具](#编排工具)
     * [在线使用](#在线使用-1)
     * [ai控制电脑](#ai控制电脑)
     * [openclaw](#openclaw)
-      * [ClawBot 插件](#clawbot-插件)
+      * [插件](#插件)
       * [云端openclaw](#云端openclaw)
     * [hermes-agent: The agent that grows with you](#hermes-agent-the-agent-that-grows-with-you)
     * [deepseek-harness: DeepSeek Harness: Everything is a Plugin.](#deepseek-harness-deepseek-harness-everything-is-a-plugin)
@@ -263,6 +264,8 @@ tags: []
 ### 在线使用
 
 - [huggingface：模型下载](https://huggingface.co/)
+
+    - [HF-Mirror：国内镜像版](https://hf-mirror.com/)
 
     - [（视频）秋芝2046：Huggingface小白AI入门，你必须了解的免费开源模型大超市](https://www.bilibili.com/video/BV1Mr4MewEY5)
 
@@ -951,15 +954,34 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 ## ai语音、音乐
 
 - [UVR5：分离人声和背景音乐](https://github.com/Anjok07/ultimatevocalremovergui)
-- [SmartSub: 视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.](https://github.com/buxuku/smartsub)
 
-### 语音转文字
+### 语音转文字（ASR）
 
 - [whisper：openai的模型](https://github.com/openai/whisper)
 
     - [Whisper-WebUI: A Web UI for easy subtitle using whisper model.](https://github.com/jhj0517/Whisper-WebUI)
 
-- [faster-whisper: Faster Whisper transcription with CTranslate2](https://github.com/SYSTRAN/faster-whisper)
+    - [whisper.cpp: Port of OpenAI's Whisper model in C/C++](https://github.com/ggml-org/whisper.cpp/tree/master)
+
+    - [faster-whisper: Faster Whisper transcription with CTranslate2](https://github.com/SYSTRAN/faster-whisper)
+
+    - [subsai: 🎞️ Subtitles generation tool (Web-UI + CLI + Python package) powered by OpenAI's Whisper and its variants 🎞️](https://github.com/absadiki/subsai)
+
+    - [buzz: Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.](https://github.com/chidiwilliams/buzz)
+
+- [WhisperLiveKit: Real-time, local speech-to-text with streaming ASR, speaker diarization, translation, and OpenAI/Deepgram-compatible APIs.](https://github.com/QuentinFuxa/WhisperLiveKit)
+
+- [vosk-api: Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node](https://github.com/alphacep/vosk-api)
+
+- [FunASR: Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.](https://github.com/modelscope/FunASR)
+
+- [sherpa-onnx: Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages](https://github.com/k2-fsa/sherpa-onnx)
+
+    - [sherpa-onnx-asr-models · 模型库（SenseVoice、Paraformer等）](https://modelscope.cn/models/ZhaoChaoqun/sherpa-onnx-asr-models)
+
+- [transcribe.cpp: ggml speech-to-text inference for 16+ model families](https://github.com/handy-computer/transcribe.cpp)
+
+- [AudioScript: [讯飞同传]免费平替——本地系统语音实时翻译转写，国际会议、外语播客、游戏语音、生肉影视，屏幕浮窗、实时字幕、离线识别。Offline real‑time Language transcription, floating live subtitles.](https://github.com/niyongsheng/AudioScript)
 
 ### 文字转语音
 
@@ -1052,10 +1074,6 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 
 - [Comet Browser: Perplexity AI推出的Comet](https://www.perplexity.ai/comet)
 
-- [（视频）AI超元域：取代ChatGPT Operator！支持DeepSeek+Web UI！Browser Use最强AI驱动的浏览器自动化框架，Roo Code轻松实现MCP](https://www.bilibili.com/video/BV1CXPCecEUk)
-
-- [browser-use：没有ui界面，依靠代码操作浏览器](https://github.com/browser-use/browser-use)
-
 - [web-ui：有ui界面操作浏览器](https://github.com/browser-use/web-ui)
 
   ```sh
@@ -1091,6 +1109,7 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 - [camofox-browser: Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement. · GitHub](https://github.com/jo-inc/camofox-browser)
 
 - [cloudflare/cloudflare-os: Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.虽然名字里面有 OS，但其实是在浏览器里使用。](https://github.com/cloudflare/cloudflare-os)
+- [ego-lite: The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.](https://github.com/citrolabs/ego-lite)
 
 ## ai搜索
 
@@ -1183,11 +1202,11 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 
 - [herdr: the runtime your coding agents live on](https://github.com/herdrdev/herdr)
 
+- [Tern · Stencil](https://stencil.so/tern)
+
 - [codux: ⬛ A native connected terminal for AI agent development. 为 AI Agent 开发而生的原生互联终端。](https://github.com/duxweb/codux)
 
 - [crush: The glamourous AI coding agent for your favourite terminal 💘](https://github.com/charmbracelet/crush)
-
-- [oh-my-pi: ⌥ AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more](https://github.com/can1357/oh-my-pi)
 
 - [openmuse: A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.](https://github.com/CopilotKit/openmuse)
 
@@ -1222,6 +1241,10 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 - [workany: 开源的 AI Agent 桌面客户端，能够执行任务、操作文件，类似于 Claude Cowork](https://github.com/workany-ai/workany)
 
 - [dexter: 金融相关的](https://github.com/virattt/dexter)
+
+- [JetBrains/thinkrail: Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need](https://github.com/JetBrains/thinkrail)
+- [AgentsRoom:cmux的替代品](https://agentsroom.dev/download/thanks?file=%2Fdownloads%2Fdesktop_1.229.0_amd64.deb)
+
 ### claude-code
 
 - [claw-code: rust重写的claude-code](https://github.com/ultraworkers/claw-code)
@@ -1253,10 +1276,15 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 
 - [copilot-cli: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.](https://github.com/github/copilot-cli)
 
+- [Muse Code的facebook的](https://dev.meta.ai/products/muse-code)
+
 - [QwenLM/qwen-code: 阿里的code](https://github.com/QwenLM/qwen-code)
 
 - [kimi-code: Kimi Code CLI — The Starting Point for Next-Gen Agents](https://github.com/MoonshotAI/kimi-code)
 - [kimi-cli: Kimi Code CLI is your next CLI agent.](https://github.com/MoonshotAI/kimi-cli)
+
+- [MiniMax-AI/cli: Generate text, images, video, speech, and music by MiniMax.](https://github.com/MiniMax-AI/cli)
+- [MiniMax-AI/minimax-code: An open-source coding agent for your terminal, powered by MiniMax.](https://github.com/MiniMax-AI/minimax-code)
 
 - codebuddy：腾讯的code
 
@@ -1271,7 +1299,16 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 - [Seed-Coder: 字节的豆包](https://github.com/ByteDance-Seed/Seed-Coder)
     - [国产大模型接入 Claude Code 教程：以 Doubao-Seed-Code 为例](https://mp.weixin.qq.com/s/ptRFIddHT3eLLmQVPzOx_g)
 
+- [XiaomiMiMo/MiMo-Code: MiMo Code: Where Models and Agents Co-Evolve](https://github.com/XiaomiMiMo/MiMo-Code)
+
 - [iflow-cli: 国产的claude code。还有手机版](https://github.com/iflow-ai/iflow-cli)
+- [pi: AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI](https://github.com/earendil-works/pi)
+
+    - [oh-my-pi: ⌥ AI Coding agent for the terminal — hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more](https://github.com/can1357/oh-my-pi)
+
+    - [prux: rust版pi](https://github.com/heng30/prux)
+    - [gupi: A native desktop workspace for Pi, built with GPUI Kit](https://github.com/suxiaoshao/gupi)
+
 - [vibe-kanban: 集成claude code等终端，可以执行多个任务，因此不需要像claude code那样光等着ai执行，并且每个任务还是在git worktree下执行](https://github.com/BloopAI/vibe-kanban)
 
 - [openwork: Claude Cowork的平替开源版](https://github.com/different-ai/openwork)
@@ -1286,6 +1323,7 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 - [paseo: 随时随地管理多个 AI 编程助手的平台。这是一款专为 Claude Code、Codex 和 OpenCode 打造的统一管理平台，提供 iOS、Android、桌面端、Web 和 CLI 等客户端，支持语音控制、跨设备协同和隔离开发等功能。](https://github.com/getpaseo/paseo)
 
 - [abtop: 像 top 一样监控 AI 编程助手的工具。这是一款监控多个 Claude Code、Codex CLI 等 AI 编程 Agent 的命令行工具，支持实时查看每个 Agent 会话的 token 用量、上下文窗口、速率限制和端口等信息。](https://github.com/graykode/abtop)
+
 - [WaLiCode：基于 Tauri + Claude Code 底层能力桥接，在 Claude Code 之上做服务与工作流增强，以 AI IDE 的方式进行辅助编码。深度集成文件系统与终端，让 AI 真正帮你写代码，而不只是给建议。](https://walicode.xiaofuge.cn/)
 
 - [DeepSeek-TUI: Coding agent for DeepSeek models that runs in your terminal](https://github.com/Hmbown/DeepSeek-TUI)
@@ -1293,6 +1331,15 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 - [DeepSeek-Reasonix: DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — leave it running.比deepseek-tui更能减少token](https://github.com/esengine/DeepSeek-Reasonix)
 
 - [jcode: The most RAM efficient harness](https://github.com/1jehuang/jcode)
+
+- [google-research/harness2](https://github.com/google-research/harness2)
+
+- [librefang: LibreFang is an open-source agent operating system written in Rust. Live demo: https://flyio.librefang.ai](https://github.com/librefang/librefang)
+### 大厂推出的agent办公
+
+- [千问办公（QwenWork）官网｜AI办公助手，专业人士都用千问办公](https://qwenwork.cn/)
+
+- [WorkBuddy - AI Agent 办公新范式](https://www.workbuddy.cn/)
 
 ### 编排工具
 
@@ -1303,10 +1350,9 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 - [opencove: Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes.](https://github.com/DeadWaveWave/opencove)
 
 - [herdr: agent终端，类似tmux。](https://github.com/ogulcancelik/herdr)
+    - [herdr-gpui: Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.](https://github.com/penso/herdr-gpui)
 
 - [cmux-gtk](https://github.com/douglas/cmux-gtk)
-
-- [orca: 跨平台agent终端](https://github.com/stablyai/orca)
 
 - [google/ax: Google 开源的 Agent 工作负载编排器](https://github.com/google/ax)
 
@@ -1358,7 +1404,7 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 
 - [openclaw-docker-cn-im: OpenClaw 的中国IM平台整合Docker版本，预装并配置了飞书、钉钉、QQ机器人、企业微信等主流中国IM软件的插件，让您可以快速部署一个支持多个中国IM平台的 AI 机器人网关](https://github.com/justlovemaki/openclaw-docker-cn-im)
 
-##### ClawBot 插件
+##### 插件
 
 - [awesome-openclaw-skills: The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞](https://github.com/VoltAgent/awesome-openclaw-skills)
 
@@ -1433,7 +1479,18 @@ curl -fsSL https://cdn.useanything.com/latest/installer.sh | sh
 
 - [skills-manager: A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.](https://github.com/xingkongliang/skills-manager)
 
+- [kitter: A simple, lightweight Skill manager built in Rust. One library, just the Skills each project needs.](https://github.com/what1f/kitter)
+
+- [browser-use：没有ui界面，依靠代码操作浏览器](https://github.com/browser-use/browser-use)
+- [chrome-use: Drive your real, logged-in Chrome from any AI agent: local CLI + MCP, native-messaging extension, session-owned tab groups and DOM/accessibility snapshots. Open source.](https://github.com/leeguooooo/chrome-use)
+
 - [video-use：剪辑视频](https://github.com/browser-use/video-use)
+
+- [bilibili-cli: A CLI for Bilibili — browse videos, users, search, and feeds from the terminal](https://github.com/public-clis/bilibili-cli)
+
+- [dsh-bili-scroll: DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你](https://github.com/c1overzz/dsh-bili-scroll)
+
+- [wx-cli-again: WeChat local data CLI (query/decrypt/export) — fresh start from wx-cli](https://github.com/jackwener/wx-cli-again)
 
 # 在线ai工具
 

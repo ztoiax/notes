@@ -22,7 +22,7 @@ tags: []
 
 - [黑域基地在线地址](https://www.hybase.com/shouji/tv/)
 
-## 手机控制电脑或安装apk
+## 手机控制和管理电视
 
 - [TV-Control-Hub: An close-source Android app that turns your phone into a smart remote for Android TV and Google TV, with secure local control and modern UI.](https://github.com/Shrey113/TV-Control-Hub)
 
@@ -30,9 +30,11 @@ tags: []
 
 - 欢视助手：远程安装apk
 
-- [Atharok / BT Remote：蓝牙连接电视的遥控，支持把手当作触控板鼠标功能等](https://gitlab.com/Atharok/BtRemote)
+- [BT Remote：蓝牙连接电视的遥控，支持把手当作触控板鼠标功能等](https://gitlab.com/Atharok/BtRemote)
 
-- [plain-app: 在浏览器中管理你的手机和电视。这是一款 Kotlin 开发的 Android 应用，让你可以在同一局域网内通过任意电脑上的浏览器，轻松查看和管理手机中的联系人、短信、通话记录、文件和照片，并支持屏幕镜像、远程操控、文件传输等功能。](https://github.com/plainhub/plain-app)
+- [tv-remote: Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.](https://github.com/HoangTran0410/tv-remote)
+
+- [GenTV: 给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.](https://github.com/Elaine-Lynn/GenTV)
 
 ### 投屏
 
@@ -51,9 +53,11 @@ tags: []
 
 - [Voyager: Material Design 3 file browser for Android with SFTP, FTP, SMB, WebDAV support](https://github.com/AlanHuang99/Voyager)
 
-- File Manager Pro+
+- [快传助手TV版_最新版快传助手下载_安卓电视APK_当贝市场](https://m.dangbei.com/wap-view-2187.html)
 
-- X-plore
+## 下载器
+
+- [download-navi: Free and Open Source software download manager](https://github.com/TachibanaGeneralLaboratories/download-navi)
 
 ## 浏览器
 
@@ -69,6 +73,8 @@ tags: []
 - [mrowser: Android TV browser for watching video from sites your TV has no app for — detects the page's HLS stream and plays it in a real native player, in sync. D-pad mouse cursor, live subtitle retiming, no Play Services.](https://github.com/m-salehi-v/mrowser)
 
 - [tv-bro: Simple web browser for android optimized to use with TV remote](https://github.com/truefedex/tv-bro)
+
+- [LinkLoomTv: LinkLoom is a Android Tv Application To Show Browsers, History, Save Web Pages Links, Share Links Between Android Mobile app and TV by Chromecast SDK and Jetpack Compose](https://github.com/Yazan98/LinkLoomTv)
 
 ## 视频
 
@@ -132,11 +138,13 @@ tags: []
 
 - [TizenTubeCobalt: Experience TizenTube on other devices that are not Tizen.](https://github.com/reisxd/TizenTubeCobalt)
 
-### 直播平台
+### 聚合多平台内容
 
 - [pure_live_TV: 跨平台。纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/M38自定义源应有尽有。](https://github.com/liuchuancong/pure_live_TV)
 
 - [dart_simple_live：一个 APP 上看各种主流直播平台](https://github.com/xiaoyaocz/dart_simple_live)
+
+- [MyDouyin: 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client](https://github.com/margbug01/MyDouyin)
 
 ### 播放器
 
@@ -167,6 +175,8 @@ tags: []
 
 - [OwnTV: Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.](https://github.com/ahXN00/OwnTV)
 
+- [cinebox: Native app for Windows, Linux, and Android TV for browsing a movie catalog and watching in one window. TMDB for discovery, Jackett or Prowlarr for releases, TorrServer for streaming.](https://github.com/dexsper/cinebox#install)
+
 #### 可以播放webdav、有刮削海报功能等的播放器
 
 - [网易爆米花 - 智能媒体库&全能播放器](https://bmh.163.com/)
@@ -174,11 +184,16 @@ tags: []
 - [VidHubTV版_最新版VidHub下载_安卓电视APK_当贝市场](https://m.dangbei.com/wap-view-9090.html)
 
 - [Ghosten-Player: 一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等。支持阿里云盘、夸克网盘、Webdav和本地媒体文件，支持Emby和Jellyfin](https://github.com/GhostenEditor/Ghosten-Player)
+
+- [debrify: 跨平台支持多种视频源的播放器，如webdav、pikpak、emby、jellyfin、iptv、youtube等](https://github.com/varunsalian/debrify)
+
 - [lomenTV-VDS: 播放NAS webdav网盘 影视剧集 TV播放器](https://github.com/jia070310/lomenTV-VDS)
 
 - [飞牛影视tv版](https://fnnas.com/download?key=tv)
 
 - [jellyfin-androidtv: Android TV Client for Jellyfin](https://github.com/jellyfin/jellyfin-androidtv)
+
+- [柠檬tv](https://github.com/jia070310/lomenTV-VDS)
 
 - emby
     - [NextPlayerCloud/Emfin: Emby三方TV客户端](https://github.com/NextPlayerCloud/Emfin)
@@ -199,6 +214,8 @@ tags: []
 
 - [hongguoTV: 安卓 TV 红果短剧客户端：项目规划、接口调研与可行性验证](https://github.com/N3urda/hongguoTV)
 
+- [hongguo-tv-releases: 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.](https://github.com/aston314/hongguo-tv-releases)
+
 ## 相册
 
 - [ShowcaseApp: 通过导入源的相册。支持本地、webdav、smb、ftp、amazon s3、immich、mtphoto、github、gitee等功能](https://github.com/mrjoechen/ShowcaseApp)
@@ -217,6 +234,7 @@ tags: []
 
 - [LtvLauncher: A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensaver, and improved UX. A customized fork of FLauncher.](https://github.com/LeanBitLab/LtvLauncher)
 - [Lumina-UI: A simple, beautiful and free Android TV launcher](https://github.com/somejuice/Lumina-UI)
+- [aerial-tv: 给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.](https://github.com/pengchujin/aerial-tv)
 
 ## 云盘
 
@@ -250,6 +268,8 @@ tags: []
 
 ## 音乐
 
+- [md3Music: 酷狗概念版 第三方音乐播放器 Flutter + Rust · GitHub](https://github.com/zzyoxml/md3Music)
+
 - [music-tv: 基于LX Server接口的TV端音乐播放器](https://github.com/boluofan/music-tv)
 
 - [walkman-tv：一款面向大屏、遥控器友好的 原生 Android TV 音乐播放器，使用 Kotlin + Jetpack Compose for TV 编写，安装后需先在设置页面配置自定义音源 ，否则播放不了音乐。](https://github.com/SincereXing/walkman-tv)
@@ -277,9 +297,16 @@ tags: []
 
 - 手机使用atvTools
 
+## ai相关
+
+
+- [cleanyourtv: 让 Claude Code 经 Wi-Fi 连接电视，自动停用广告、推荐流、遥测及不需要的预装组件；投屏、语音助手等功能可以按需保留，也支持备份与恢复。](https://github.com/Gathin23/cleanyourtv)
+
 ## 其他
 
 - AIDA64：查看硬件参数
+
+- [cpu-info: CPU Info is a multiplatform application which provides information about device hardware and software](https://github.com/kamgurgul/cpu-info)
 
 - [电视屏幕大师TV版_最新版电视屏幕大师下载_安卓电视APK_当贝市场](https://m.dangbei.com/wap-view-3511.html)
 

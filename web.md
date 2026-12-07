@@ -150,6 +150,10 @@ tags: []
 
 - [WebRTC-Leak-Prevent: Prevent WebRTC leaks in Chromium browsers.](https://github.com/a8763506128977812212307169331690/WebRTC-Leak-Prevent)
 
+- [BewlyCat: BewlyCat——基于BewlyBewly开发的Bilibili拓展](https://github.com/keleus/BewlyCat)
+
+- [LinkSwift: 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘](https://github.com/hmjz100/LinkSwift)
+
 ## 命令行cli
 
 - [chrome-devtools-cli: 一个 Rust 命令行工具，通过 DevTools 协议连接到系列里的 Chrome 浏览器，进行网页操作，默认自动连接，可供 AI Agent 调用。](https://github.com/aeroxy/chrome-devtools-cli)

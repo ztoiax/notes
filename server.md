@@ -93,6 +93,7 @@ tags: []
     * [综合工具](#综合工具)
       * [hackingtool: awesome项目，包含高star的工具](#hackingtool-awesome项目包含高star的工具)
       * [trivy：漏洞扫描，一条命令就可以获取安全报告。包括容器、文件系统、虚拟机、操作系统、软件运行依赖、开源许可证是否合规使用等。](#trivy漏洞扫描一条命令就可以获取安全报告包括容器文件系统虚拟机操作系统软件运行依赖开源许可证是否合规使用等)
+      * [cve-intel: Local security intelligence for CVE triage - 40 data sources and 41 tools, risk scores and an MCP server for AI agents, all in native Rust. Private by default.](#cve-intel-local-security-intelligence-for-cve-triage---40-data-sources-and-41-tools-risk-scores-and-an-mcp-server-for-ai-agents-all-in-native-rust-private-by-default)
     * [防火墙](#防火墙)
       * [tcp_wrappers: 第二层防火墙](#tcp_wrappers-第二层防火墙)
     * [文件相关](#文件相关)
@@ -1934,6 +1935,8 @@ lynis audit system
 #### [hackingtool: awesome项目，包含高star的工具](https://github.com/Z4nzu/hackingtool)
 
 #### [trivy：漏洞扫描，一条命令就可以获取安全报告。包括容器、文件系统、虚拟机、操作系统、软件运行依赖、开源许可证是否合规使用等。](https://github.com/aquasecurity/trivy)
+
+#### [cve-intel: Local security intelligence for CVE triage - 40 data sources and 41 tools, risk scores and an MCP server for AI agents, all in native Rust. Private by default.](https://github.com/Fazmin/cve-intel#install)
 
 ### 防火墙
 

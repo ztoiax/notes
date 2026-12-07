@@ -14,14 +14,14 @@ tags: []
     * [下载商店](#下载商店)
       * [在线下载商店](#在线下载商店)
     * [cli](#cli)
-    * [系统相关](#系统相关)
+    * [gui](#gui)
   * [原生linux系统运行在手机上](#原生linux系统运行在手机上)
   * [app](#app)
     * [其他](#其他)
     * [工具](#工具)
       * [密码管理器](#密码管理器)
       * [2fa验证](#2fa验证)
-    * [系统相关](#系统相关-1)
+    * [系统相关](#系统相关)
       * [adb相关](#adb相关)
       * [性能监控和设备信息查看](#性能监控和设备信息查看)
     * [手势相关](#手势相关)
@@ -30,9 +30,12 @@ tags: []
     * [手机与电脑和其他设备交互](#手机与电脑和其他设备交互)
       * [投屏和管理手机](#投屏和管理手机)
       * [类似锤子的tnt交互](#类似锤子的tnt交互)
+      * [手机变成电脑的监控面板](#手机变成电脑的监控面板)
       * [手机变成电脑外设](#手机变成电脑外设)
       * [手机分享文件或应用给另一部手机](#手机分享文件或应用给另一部手机)
     * [下载器](#下载器)
+      * [bt相关](#bt相关)
+      * [支持下载各种平台的下载器](#支持下载各种平台的下载器)
     * [浏览器](#浏览器)
     * [邮箱](#邮箱)
     * [编辑器](#编辑器)
@@ -65,6 +68,7 @@ tags: []
       * [DNS相关](#dns相关)
       * [代理工具](#代理工具)
         * [clash](#clash)
+    * [查看和修改硬件参数](#查看和修改硬件参数)
     * [安全渗透工具](#安全渗透工具)
     * [虚拟机](#虚拟机)
     * [手机运行linux系统](#手机运行linux系统)
@@ -72,10 +76,12 @@ tags: []
     * [游戏相关](#游戏相关-1)
     * [浏览器](#浏览器-1)
     * [聊天软件](#聊天软件)
+    * [健身相关](#健身相关)
     * [第三方客户端](#第三方客户端)
     * [美化](#美化)
     * [ai](#ai)
-      * [openclaw](#openclaw)
+      * [agent](#agent)
+        * [openclaw](#openclaw)
       * [编排工具](#编排工具)
 * [刷机](#刷机)
   * [解bl锁和root相关](#解bl锁和root相关)
@@ -118,6 +124,8 @@ tags: []
 
 - [Github-Store: 平台的 GitHub 应用商店。这是一款基于 Kotlin 开发的跨平台开源应用商店客户端，支持一键发现热门开源项目、下载安装包（如 APK、EXE、DMG 、 AppImage、DEB、RPM等），以及追踪已安装应用并提示更新。](https://github.com/rainxchzed/Github-Store)
 
+- [Komi Store — Open-Source App Store for GitHub Releases](https://komistore.app/)
+
 - [Obtainium: 更新app的商店，可以导入多个源](https://github.com/ImranR98/Obtainium)
 
 - obtainxt：Obtainium的分支，功能更丰富
@@ -126,6 +134,7 @@ tags: []
 
 - [IzzyOnDroid F-Droid Repository](https://apt.izzysoft.de/fdroid/)
 - [Open Source Apps APK for Android - OpenAPK](https://www.openapk.net/)
+- [APKCube - Download APK for Android Apps & Games](https://apkcube.com/)
 
 ### cli
 
@@ -145,13 +154,16 @@ tags: []
 - [android-cli](https://developer.android.com/tools/agents/android-cli)
     - [android/skills](https://github.com/android/skills/tree/main)
 
-### 系统相关
+### gui
 
 - [kite：小米性能监控工具](https://kite.mi.com/#/documents/instructions/quickstart?id=%e5%bf%ab%e9%80%9f%e5%bc%80%e5%a7%8b)
 
 - [ApkToolPlus: gui版 apk 逆向分析工具](https://github.com/CYRUS-STUDIO/ApkToolPlus?tab=readme-ov-file)
 
 - [blutter: 逆向](https://github.com/worawit/blutter)
+
+- [搞机工具箱](https://jamcz.com/)
+    - [搞机工具箱网页版](https://czjam.github.io/gjgjxweb/)
 
 ## 原生linux系统运行在手机上
 
@@ -355,6 +367,8 @@ tags: []
 
 - [AuroraStore：匿名googleplay商店](https://github.com/whyorean/AuroraStore)
 
+- [Komi Store — Open-Source App Store for GitHub Releases](https://komistore.app/)
+
 ### 手机与电脑和其他设备交互
 
 - [syncclipboard-mobile: 跨平台SyncClipboard 移动应用](https://github.com/Jeric-X/syncclipboard-mobile)
@@ -371,6 +385,8 @@ tags: []
 - [aya: adb gui版.支持投屏,可以监控手机cpu,内存等](https://github.com/liriliri/aya)
 
 - [scrcpy: 投屏](https://github.com/Genymobile/scrcpy)
+
+- [phoneport-scrcpy-gui: Free, open-source scrcpy GUI: mirror and control your Android phone from Windows, macOS or Linux. 35 ms latency, 120 fps, audio, wireless QR pairing, APK install, no root.](https://github.com/manemaidinferno/phoneport-scrcpy-gui)
 
 - [App-Scrcpy: A scrcpy-inspired Android screen, audio, and control streaming client for Windows — built without ADB, using pure WebSocket communication.](https://github.com/Shrey113/App-Scrcpy)
 
@@ -392,11 +408,19 @@ tags: []
 
 - [SubnetDesk: LAN-only remote desktop based on RustDesk](https://github.com/zibo-chen/SubnetDesk)
 
-- [Macro-Deck-Client-App: 可以自定义手机使其变成监控面板，从而更好的利用旧手机](https://github.com/Macro-Deck-App/Macro-Deck-Client-App)
+- [nectarlink: Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.](https://github.com/thtbee/nectarlink)
 
 #### 类似锤子的tnt交互
 
 - [Android-Dex: Enable a full desktop experience from any Android device over Wi‑Fi. No root, scrcpy-powered, Flutter desktop app with wireless ADB, per‑app audio, and quick controls.](https://github.com/Shrey113/Android-Dex)
+
+- [VoyageOS](https://voyageos.xingchencloud.top/)
+
+#### 手机变成电脑的监控面板
+
+- [Macro-Deck-Client-App: 可以自定义手机使其变成监控面板，从而更好的利用旧手机](https://github.com/Macro-Deck-App/Macro-Deck-Client-App)
+
+- [phonebox: Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.](https://github.com/ersinkoc/phonebox)
 
 #### 手机变成电脑外设
 
@@ -414,14 +438,25 @@ tags: []
 
 - [Tixati：跨平台的下载器，可以代替迅雷](https://tixati.com/)
 
-- [Seal：可以下载各大视频平台资源下载器](https://github.com/JunkFood02/Seal)
-
-- [ytdlnis: Full-featured audio/video downloader for Android using yt-dlp](https://github.com/deniscerri/ytdlnis)
-
 - [Aria2Android: An Android app that allows you run aria2 on your device](https://github.com/devgianlu/Aria2Android)
 
-
 - [aria2-next: 跨平台Redefining the next generation of aria2](https://github.com/AnInsomniacy/aria2-next)
+
+- [ab-download-manager：类似idm的下载器](https://github.com/amir1376/ab-download-manager)
+
+- [download-navi: Free and Open Source software download manager](https://github.com/TachibanaGeneralLaboratories/download-navi)
+
+#### bt相关
+
+- [BiglyBT-Android: BiglyBT for Android, torrent client and remote control app](https://github.com/BiglySoftware/BiglyBT-Android)
+
+- [TorrServe: Android client for TorrServer](https://github.com/YouROK/TorrServe)
+
+#### 支持下载各种平台的下载器
+
+- [Seal: 🦭 Video/Audio Downloader for Android, based on yt-dlp](https://github.com/JunkFood02/Seal)
+
+- [ytdlnis: Full-featured audio/video downloader for Android using yt-dlp](https://github.com/deniscerri/ytdlnis)
 
 ### 浏览器
 
@@ -527,6 +562,8 @@ tags: []
 - [nextplayer: An Android native video player](https://github.com/anilbeesetti/nextplayer)
 
 - [Ghosten-Player: 一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等 / A video player that supports direct connection to network disk, metadata scraping, IPTV, file management, etc.](https://github.com/GhostenEditor/Ghosten-Player)
+
+- [debrify: 跨平台支持多种视频源的播放器，如webdav、pikpak、emby、jellyfin、iptv、youtube等](https://github.com/varunsalian/debrify)
 
 - [only_player: 增强的 Android 视频播放器。支持webdab、smb、ftp](https://github.com/Kindness-Kismet/only_player)
 
@@ -762,6 +799,10 @@ tags: []
 
 - [clashmi: Clash Mihomo for iOS/MacOS/Android/Windows/Linux](https://github.com/KaringX/clashmi)
 
+### 查看和修改硬件参数
+
+- [cpu-info: CPU Info is a multiplatform application which provides information about device hardware and software](https://github.com/kamgurgul/cpu-info)
+
 ### 安全渗透工具
 
 - [Kali NetHunter App Store - Android App Repository for Penetraton Testing and Forensics](https://store.nethunter.com/packages/com.offsec.nethunter/)
@@ -805,6 +846,12 @@ tags: []
 - [Lemuroid：游戏机模拟器](https://github.com/Swordfish90/Lemuroid)
     - [Lemuroid游戏ROM](https://www.emulatorgames.net/roms/)
 
+- [nx2android: switch游戏原生安卓版](https://github.com/shirai91/nx2android)
+
+- [quiver-launcher: 跨平台A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.](https://github.com/QuiverLauncher/quiver-launcher)
+
+- [DroidDeck: DroidDeck brings the SteamOS experience to Android](https://github.com/Droid-Deck/DroidDeck)
+
 ### 浏览器
 
 - [BetterVia: 让Via变得更好 / Make Via Better](https://github.com/JiGuroLGC/BetterVia)
@@ -814,6 +861,10 @@ tags: []
 ### 聊天软件
 
 - [simplex-chat/simplex-chat: SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!](https://github.com/simplex-chat/simplex-chat)
+
+### 健身相关
+
+- [openGym: Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.](https://github.com/DuarteSantos8/openGym)
 
 ### 第三方客户端
 
@@ -879,7 +930,11 @@ tags: []
 
 - [paseo: 随时随地管理多个 AI 编程助手的平台。这是一款专为 Claude Code、Codex 和 OpenCode 打造的统一管理平台，提供 iOS、Android、桌面端、Web 和 CLI 等客户端，支持语音控制、跨设备协同和隔离开发等功能。](https://github.com/getpaseo/paseo)
 
-#### openclaw
+#### agent
+
+[dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。](https://github.com/ccch1mneyyy/dsh-go)
+
+##### openclaw
 
 - [ZeroClaw-Android: Run AI agents 24/7 on your Android phone. Native Rust core, 25+ providers (OpenAI, Claude, Gemini, Groq, DeepSeek, Ollama), encrypted key storage, plugin browser, Material You UI. Self-hosted alternative to Mac Mini setups. MIT licensed.](https://github.com/Natfii/ZeroClaw-Android)
 
@@ -1156,3 +1211,5 @@ tags: []
 # 类似项目
 
 - [awesome-android-root](https://github.com/fynks/awesome-android-root)
+
+- [foss-apps: a list of 100+ awesome open source android apps 📱](https://github.com/albertomosconi/foss-apps)
